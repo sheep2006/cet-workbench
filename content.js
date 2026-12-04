@@ -1,7 +1,7 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
 "news": [
     {
       "id": "n01",
@@ -13,37 +13,37 @@ window.CET_CONTENT = {
     {
       "id": "n02",
       "date": "2026-12-01",
+      "src": "CGTN·Culture",
+      "title": "Ski, soak, strike: How Arxan is drawing the world to its snow season",
+      "link": "https://news.cgtn.com/news/2026-12-01/Ski-soak-strike-How-Arxan-is-drawing-the-world-to-its-snow-season-1SwjiGRkhiM/p.html"
+    },
+    {
+      "id": "n03",
+      "date": "2026-12-01",
       "src": "CGTN·Business",
       "title": "It wasn't a meteor, it was Shenzhou-23 coming home",
       "link": "https://news.cgtn.com/news/2026-12-01/It-wasn-t-a-meteor-it-was-Shenzhou-23-coming-home-1Swq7VglX5C/p.html"
     },
     {
-      "id": "n03",
+      "id": "n04",
       "date": "2026-12-01",
       "src": "CGTN·China",
       "title": "HKSAR hosts Interpol gathering to strengthen intl. cooperation",
       "link": "https://news.cgtn.com/news/2026-12-01/HKSAR-hosts-Interpol-gathering-to-strengthen-intl-cooperation-1SuVVMx3pkc/p.html"
     },
     {
-      "id": "n04",
+      "id": "n05",
       "date": "2026-12-01",
       "src": "CGTN·China",
       "title": "Ski, soak, strike: How Arxan is drawing the world to its snow season",
       "link": "https://news.cgtn.com/news/2026-12-01/Ski-soak-strike-How-Arxan-is-drawing-the-world-to-its-snow-season-1SwjiGRkhiM/p.html"
     },
     {
-      "id": "n05",
-      "date": "2026-11-30",
-      "src": "CGTN·Culture",
-      "title": "Longjing prawns, a taste of Hangzhou",
-      "link": "https://news.cgtn.com/news/2026-11-30/Longjing-prawns-a-taste-of-Hangzhou-1SuF0DUvfvq/p.html"
-    },
-    {
       "id": "n06",
-      "date": "2026-11-24",
+      "date": "2026-11-23",
       "src": "CGTN·Culture",
-      "title": "British-born Chinese woman sets out to reconnect with her roots",
-      "link": "https://news.cgtn.com/news/2026-11-24/British-born-Chinese-woman-sets-out-to-reconnect-with-her-roots--1SiZS4DdG0g/p.html"
+      "title": "Western-style gates showcase architectural fusion at Beijing temple",
+      "link": "https://news.cgtn.com/news/2026-11-23/Western-style-gates-showcase-architectural-fusion-at-Beijing-temple-1Sj7skp9y5W/p.html"
     },
     {
       "id": "n07",
@@ -54,17 +54,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n08",
+      "date": "2026-11-21",
+      "src": "CGTN·Culture",
+      "title": "China Media Group premieres show about pre-Qin era masters",
+      "link": "https://news.cgtn.com/news/2026-11-21/China-Media-Group-premieres-show-about-pre-Qin-era-masters-1SfLHSuQyFa/p.html"
+    },
+    {
+      "id": "n09",
       "date": "2026-11-20",
       "src": "CGTN·Business",
       "title": "Anthropic's blockbuster IPO tests Wall Street's faith in the AI boom",
       "link": "https://news.cgtn.com/news/2026-11-20/Anthropic-s-blockbuster-IPO-tests-Wall-Street-s-faith-in-the-AI-boom-1SdtFfj8t44/p.html"
-    },
-    {
-      "id": "n09",
-      "date": "2026-11-19",
-      "src": "CGTN·Culture",
-      "title": "Guangcai porcelain: A 300-year legacy of color and craft",
-      "link": "https://news.cgtn.com/news/2026-11-19/Guangcai-porcelain-A-300-year-legacy-of-color-and-craft-1Scltk2a4xy/p.html"
     },
     {
       "id": "n10",
@@ -75,17 +75,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n11",
-      "date": "2026-11-17",
-      "src": "CGTN·Sports",
-      "title": "Belgium legend Lukaku retires from international football",
-      "link": "https://news.cgtn.com/news/2026-11-17/Belgium-legend-Lukaku-retires-from-international-football-1S8Cl1swsnu/p.html"
-    },
-    {
-      "id": "n12",
       "date": "2026-11-11",
       "src": "CGTN·Travel",
       "title": "Renting a bike? Here’s What to Say in Mandarin",
       "link": "https://news.cgtn.com/news/2026-11-11/Renting-a-bike-Here-s-What-to-Say-in-Mandarin-1RZcehX3EQg/p.html"
+    },
+    {
+      "id": "n12",
+      "date": "2026-11-08",
+      "src": "CGTN·Sports",
+      "title": "China retains women's trampoline team world title in Nanjing",
+      "link": "https://news.cgtn.com/news/2026-11-08/China-retains-women-s-trampoline-team-world-title-in-Nanjing-1RTHJuAjm48/p.html"
     },
     {
       "id": "n13",
@@ -96,17 +96,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n14",
-      "date": "2026-10-25",
+      "date": "2026-10-24",
       "src": "CGTN·Sports",
-      "title": "2026 Baoji Marathon kicks off, drawing runners from all walks of life",
-      "link": "https://news.cgtn.com/news/2026-10-25/2026-Baoji-Marathon-kicks-off-drawing-runners-from-all-walks-of-life-1Rxee9hoZ6E/p.html"
+      "title": "Baoji Marathon draws 31,000 runners, highlights ancient culture",
+      "link": "https://news.cgtn.com/news/2026-10-24/Baoji-Marathon-draws-31-000-runners-highlights-ancient-culture-1RvD06t6jHG/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-17",
+      "date": "2026-10-16",
       "src": "CGTN·Sports",
-      "title": "How Zheng Qinwen transformed her game and mindset in two months",
-      "link": "https://news.cgtn.com/news/2026-10-17/How-Zheng-Qinwen-transformed-her-game-and-mindset-in-two-months-1RjbdSFXKwg/p.html"
+      "title": "Shared love of pickleball draws young Americans and Chinese together",
+      "link": "https://news.cgtn.com/news/2026-10-16/Shared-love-of-pickleball-draws-young-Americans-and-Chinese-together-1RhGZh1Hh8Q/p.html"
     }
   ],
   "readings": [
