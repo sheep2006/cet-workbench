@@ -1,42 +1,42 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "src": "CGTN·China",
-      "title": "Deputy PM of Luxembourg to visit China, attend Air Silk Road forum",
-      "link": "https://news.cgtn.com/news/2026-12-02/Deputy-PM-of-Luxembourg-to-visit-China-attend-Air-Silk-Road-forum--1SxYztAZBC0/p.html"
+      "title": "Next World: Redefining human-machine interaction",
+      "link": "https://news.cgtn.com/news/2026-12-03/Next-World-Redefining-human-machine-interaction-1SzwhInHokM/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-11-30",
-      "src": "CGTN·Culture",
-      "title": "Longjing prawns, a taste of Hangzhou",
-      "link": "https://news.cgtn.com/news/2026-11-30/Longjing-prawns-a-taste-of-Hangzhou-1SuF0DUvfvq/p.html"
+      "date": "2026-12-01",
+      "src": "CGTN·Business",
+      "title": "It wasn't a meteor, it was Shenzhou-23 coming home",
+      "link": "https://news.cgtn.com/news/2026-12-01/It-wasn-t-a-meteor-it-was-Shenzhou-23-coming-home-1Swq7VglX5C/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-11-30",
-      "src": "CGTN·Business",
-      "title": "China-US business exchanges see strong momentum in 2026",
-      "link": "https://news.cgtn.com/news/2026-11-30/China-US-business-exchanges-see-strong-momentum-in-2026-1SuDTRTFhWE/p.html"
+      "date": "2026-12-01",
+      "src": "CGTN·China",
+      "title": "HKSAR hosts Interpol gathering to strengthen intl. cooperation",
+      "link": "https://news.cgtn.com/news/2026-12-01/HKSAR-hosts-Interpol-gathering-to-strengthen-intl-cooperation-1SuVVMx3pkc/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "src": "CGTN·China",
-      "title": "Judy’s Ping-Pong Diplomacy journey",
-      "link": "https://news.cgtn.com/news/2026-11-30/Judy-s-Ping-Pong-Diplomacy-journey--1SuTpoJCmSQ/p.html"
+      "title": "Ski, soak, strike: How Arxan is drawing the world to its snow season",
+      "link": "https://news.cgtn.com/news/2026-12-01/Ski-soak-strike-How-Arxan-is-drawing-the-world-to-its-snow-season-1SwjiGRkhiM/p.html"
     },
     {
       "id": "n05",
       "date": "2026-11-30",
-      "src": "CGTN·China",
-      "title": "China outlines arrangements for DPRK leader's upcoming state visit",
-      "link": "https://news.cgtn.com/news/2026-11-30/China-outlines-arrangements-for-DPRK-leader-s-upcoming-state-visit-1SuKHgLI8bC/p.html"
+      "src": "CGTN·Culture",
+      "title": "Longjing prawns, a taste of Hangzhou",
+      "link": "https://news.cgtn.com/news/2026-11-30/Longjing-prawns-a-taste-of-Hangzhou-1SuF0DUvfvq/p.html"
     },
     {
       "id": "n06",
@@ -47,31 +47,31 @@ window.CET_CONTENT = {
     },
     {
       "id": "n07",
-      "date": "2026-11-20",
-      "src": "CGTN·Business",
-      "title": "Full text: APEC Trade Digitalization Cooperation Framework (2027-2030)",
-      "link": "https://news.cgtn.com/news/2026-11-20/Full-text-APEC-Trade-Digitalization-Cooperation-Framework-2027-2030--1SdVk7mWOKA/p.html"
+      "date": "2026-11-22",
+      "src": "CGTN·Travel",
+      "title": "How do migrant caravans cross into Mexico?",
+      "link": "https://newsus.cgtn.com/news/2026-11-22/How-do-migrant-caravans-cross-into-Mexico--1SgvvVyVG7K/p.html"
     },
     {
       "id": "n08",
+      "date": "2026-11-20",
+      "src": "CGTN·Business",
+      "title": "Anthropic's blockbuster IPO tests Wall Street's faith in the AI boom",
+      "link": "https://news.cgtn.com/news/2026-11-20/Anthropic-s-blockbuster-IPO-tests-Wall-Street-s-faith-in-the-AI-boom-1SdtFfj8t44/p.html"
+    },
+    {
+      "id": "n09",
       "date": "2026-11-19",
       "src": "CGTN·Culture",
       "title": "Guangcai porcelain: A 300-year legacy of color and craft",
       "link": "https://news.cgtn.com/news/2026-11-19/Guangcai-porcelain-A-300-year-legacy-of-color-and-craft-1Scltk2a4xy/p.html"
     },
     {
-      "id": "n09",
-      "date": "2026-11-18",
-      "src": "CGTN·Travel",
-      "title": "Step into Qianlong Garden: An imperial retreat and its restoration",
-      "link": "https://news.cgtn.com/news/2026-11-18/Step-into-Qianlong-Garden-An-imperial-retreat-and-its-restoration-1SaOcIDWbVC/p.html"
-    },
-    {
       "id": "n10",
-      "date": "2026-11-18",
+      "date": "2026-11-19",
       "src": "CGTN·Business",
-      "title": "China's capital market reform charts a new course",
-      "link": "https://news.cgtn.com/news/2026-11-18/China-s-capital-market-reform-charts-a-new-course-1SaMi7OqLiU/p.html"
+      "title": "China, Russia and US: Global economic share, Asia-Pacific roles",
+      "link": "https://news.cgtn.com/news/2026-11-19/China-Russia-and-US-Global-economic-share-Asia-Pacific-roles-1Sc8DxcAHm0/p.html"
     },
     {
       "id": "n11",
@@ -82,17 +82,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n12",
-      "date": "2026-11-08",
+      "date": "2026-11-11",
       "src": "CGTN·Travel",
-      "title": "Chinese intangible cultural heritage expo reimagines tradition",
-      "link": "https://news.cgtn.com/news/2026-11-08/Chinese-intangible-cultural-heritage-expo-reimagines-tradition-1RU2uaGIB3O/p.html"
+      "title": "Renting a bike? Here’s What to Say in Mandarin",
+      "link": "https://news.cgtn.com/news/2026-11-11/Renting-a-bike-Here-s-What-to-Say-in-Mandarin-1RZcehX3EQg/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-05",
+      "date": "2026-11-07",
       "src": "CGTN·Travel",
-      "title": "Yundang Lake: Where nature meets city life",
-      "link": "https://news.cgtn.com/news/2026-11-05/Yundang-Lake-Where-nature-meets-city-life-1ROJWS0uw5W/p.html"
+      "title": "Chengdu to launch comedy festival in 2027 to boost cultural tourism",
+      "link": "https://news.cgtn.com/news/2026-11-07/Chengdu-to-launch-comedy-festival-in-2027-to-boost-cultural-tourism-1RSqVmWOXPG/p.html"
     },
     {
       "id": "n14",
